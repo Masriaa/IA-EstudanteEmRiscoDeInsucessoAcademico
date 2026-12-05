@@ -1,0 +1,57 @@
+atributo,coeficiente,n (treino),razão de chances
+Course = Informatics Engineering (9119),1.0533303168766854,83,2.867183866535238
+Application mode = Over 23 years old (39),0.630897562843979,538,1.8792966093015189
+Course = Animation and Multimedia Design (171),0.6258844278420745,136,1.8698990170710497
+Application mode = Holders of other higher courses (7),0.6244002563612837,103,1.8671258247335005
+Course = Basic Education (9853),0.558854329766338,112,1.7486679554165785
+Course = Equinculture (9130),0.504791951756292,91,1.6566408233915226
+Course = Management (evening attendance) (9991),0.41138925085954736,171,1.5089125877822902
+Age at enrollment (+1 desvio-padrão),0.2870256127641739,2904,1.3324583409798831
+Daytime/evening attendance = Diurno (Daytime) (1),0.21018802932835173,2572,1.2339100494234876
+Application mode = Transfer (42),0.17716838034492913,53,1.1938320940641465
+Course = Management (9147),0.17138890134251075,217,1.1869522666034695
+Previous qualification = 12th year of schooling - not completed (9),0.16580716580471247,8,1.1803454688076376
+Previous qualification = Higher education - degree (3),0.16462795125463148,102,1.178954408597112
+Application mode = 3rd phase - general contingent (18),0.10464927837663808,89,1.1103211284312147
+Previous qualification = Higher education - bachelor's degree (2),0.10094728627808373,14,1.1062183273411659
+Application mode = Change of course (43),0.09505687248344792,198,1.0997213972345852
+Course = Biofuel Production Technologies (33),0.09356990157845974,6,1.0980873586982678
+Previous qualification = Higher education - master's (4),0.08605753645784747,7,1.089869033704905
+Previous qualification = Technological specialization course (39),0.07445986282277359,118,1.0773021027890544
+Application order (+1 desvio-padrão),0.0654370748353854,2904,1.0676255546860058
+Course = Tourism (9254),0.05763466006067537,168,1.0593279102112552
+Previous qualification = Higher education - doctorate (5),0.053870725747759474,1,1.0553481639915459
+Application mode = Ordinance No. 612/93 (2),0.04555115726980966,2,1.0466045446755314
+Previous qualification = Basic education 3rd cycle (9th/10th/11th year) or equiv. (19),0.03877234269590885,119,1.0395337992474651
+"Application mode = Ordinance No. 533-A/99, item b2 (Different Plan) (26)",0.03149512284504076,1,1.0319963423772929
+Previous qualification = 10th year of schooling - not completed (15),0.029833250245075424,1,1.0302827202378648
+Application mode = Change of institution/course (51),-0.0005215051195984637,36,0.9994786308405608
+Previous qualification = Other - 11th year of schooling (12),-0.005290336572174999,27,0.994723632613594
+Application mode = Technological specialization diploma holders (44),-0.007459860509969489,115,0.9925678951886806
+Previous qualification (grade) (+1 desvio-padrão),-0.011671368533627338,2904,0.9883964776788559
+Previous qualification = Basic education 2nd cycle (6th/7th/8th year) or equiv. (38),-0.013387754367108309,5,0.986701463032392
+Previous qualification = 11th year of schooling - not completed (10),-0.020544963766500387,3,0.9796646460717946
+Course = Advertising and Marketing Management (9670),-0.03585533811660924,178,0.9647798502588025
+Previous qualification = Frequency of higher education (6),-0.05817816234378377,11,0.9434818395261461
+Course = Journalism and Communication (9773),-0.059949751913382233,244,0.9418118566390423
+Application mode = Change of institution/course (International) (57),-0.0599588814493183,1,0.9418032583731013
+Previous qualification = Higher education - master (2nd cycle) (43),-0.06281491893572681,6,0.9391172704292827
+Application mode = 1st phase - special contingent (Azores Island) (5),-0.07049946497511575,6,0.9319282381304647
+Application mode = Ordinance No. 854-B/99 (10),-0.07116872784112908,7,0.9313047418316274
+Application mode = 2nd phase - general contingent (17),-0.0783641298922137,559,0.9246276806599424
+Course = Oral Hygiene (9556),-0.1447116931830125,63,0.865271720888828
+Previous qualification = Higher education - degree (1st cycle) (40),-0.1528182482988113,24,0.858285702522624
+Course = Agronomy (9003),-0.17480517519668137,135,0.8396205837507187
+Previous qualification = Professional higher technical course (42),-0.17681388736148906,24,0.8379357204395549
+Daytime/evening attendance = Noturno (Evening) (0),-0.18808834869243723,332,0.8285415034405397
+Previous qualification = Secondary education (1),-0.20242816902528438,2434,0.8167451480911675
+Course = Veterinary Nursing (9085),-0.2145747708097837,211,0.8068844780705031
+Application mode = International student (bachelor) (15),-0.24220234735095356,15,0.7848973395847151
+Application mode = Short cycle diploma holders (53),-0.2842395553661703,21,0.7525863370146827
+Admission grade (+1 desvio-padrão),-0.3279730183315247,2904,0.7203824565636991
+Application mode = 1st phase - special contingent (Madeira Island) (16),-0.4187879716983216,20,0.6578436619562664
+Application mode = 1st phase - general contingent (1),-0.45391650568642355,1140,0.6351357612565427
+Course = Communication Design (9070),-0.48076440070079507,139,0.6183105740819264
+Course = Social Service (evening attendance) (8014),-0.5994775995519849,161,0.5490984104375989
+Course = Social Service (9238),-0.7011448021373659,254,0.4960171371554862
+Course = Nursing (9500),-1.0434605278370546,535,0.3522336561082049
