@@ -1,0 +1,2 @@
+modelo,semente,n_teste,acuracia,precisao_evasao,revocacao_evasao,f1_evasao,ap_pr,cv5_f1_evasao_media,hiperparametros
+arvore_decisao,42,726,0.6281,0.5174,0.7324,0.6064,0.5908,0.6098,"{'clf__class_weight': 'balanced', 'clf__max_depth': 5}"
