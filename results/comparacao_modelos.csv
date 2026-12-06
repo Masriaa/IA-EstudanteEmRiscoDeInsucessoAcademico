@@ -1,0 +1,4 @@
+modelo,semente,n_teste,acuracia,precisao_evasao,revocacao_evasao,f1_evasao,ap_pr,cv5_f1_evasao_media,hiperparametros
+classe_majoritaria,42,726,0.6085,0.0,0.0,0.0,0.3915,0.0,{'strategy': 'most_frequent'}
+regressao_logistica,42,726,0.6928,0.595,0.6725,0.6314,0.6744,0.6431,"{'clf__C': 0.1, 'clf__class_weight': 'balanced'}"
+arvore_decisao,42,726,0.6281,0.5174,0.7324,0.6064,0.5908,0.6098,"{'clf__class_weight': 'balanced', 'clf__max_depth': 5}"
