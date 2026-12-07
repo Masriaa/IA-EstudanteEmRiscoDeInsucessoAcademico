@@ -99,3 +99,16 @@ Caso deseje regenerar a base limpa ou as tabelas e figuras da pasta `results/`:
 python src/data_prep.py
 python src/gerar_graficos.py
 ```
+
+---
+
+## Verificações e Casos de Teste
+
+Para validar a robustez do sistema antes da entrega, foram executados testes cobrindo os cenários principais, entradas inválidas e casos-limite:
+
+| Cenário de Teste | Entrada Fornecida | Comportamento e Saída Esperada |
+| :--- | :--- | :--- |
+| **Caso Principal (Consistência Individual vs. Lote)** | Perfil completo (`Course = 9500`, `Admission grade = 135.0`, `Age = 19`) submetido tanto pelo formulário individual quanto via CSV em lote | Ambos utilizam `prever_estudantes()` e retornam exatamente a mesma estimativa: **15,48%** de probabilidade de evasão (`Graduate`, faixa **Baixo**). |
+| **Entrada Inválida (Categoria Desconhecida)** | Registro em lote com código inédito (`Application mode = 999`) | O `OneHotEncoder(handle_unknown="ignore")` mapeia a categoria desconhecida para vetor nulo sem interromper a execução e gera estimativa válida (**21,34%**). |
+| **Caso-Limite (Campo Ausente / `NaN`)** | Registro com nota anterior ausente (`Previous qualification (grade) = NaN`) | A interface exibe alerta informativo e o `SimpleImputer(strategy="median")` preenche o campo com a mediana aprendida no treino. |
+| **Persistência e Exportação** | Consultas realizadas nas abas Individual e Lote | Entradas, modelos selecionados, data/hora e probabilidades são gravados em `results/historico_execucoes.csv` com opção de download. |
