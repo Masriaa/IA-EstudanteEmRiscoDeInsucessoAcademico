@@ -44,6 +44,7 @@ o sistema desenvolvido consiste estritamente em um protótipo acadêmico de apoi
 │   └── preditor.py         # Núcleo de inferência, validação e fatores associados
 ├── relatorio.pdf           # Relatório técnico completo (8 páginas)
 └── requirements.txt        # Dependências do projeto
+```
 
 ## Fonte dos Dados
 
